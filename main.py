@@ -9,3 +9,5 @@ table.add_row("MSFT", "$410.50")
 table.add_row("TSLA", "$250.20")
 
 Console().print(table)
+
+print("Pushed from my PC")
